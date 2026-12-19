@@ -9,7 +9,6 @@
   <meta name="description" content="Arepas venezolanas artesanales en Granada. Patacones, tequeños, sancocho y comida recién hecha. Delivery y pedidos para llevar." />
   <link rel="canonical" href="https://elchiringuitodelaarepa.es/" />
   <link rel="icon" href="/assets/img/favicon-aniversario.png" />
-  
 
   <meta property="og:title" content="El Chiringuito de la Arepa" />
   <meta property="og:description" content="Autenticidad venezolana, hecha al momento." />
@@ -226,10 +225,15 @@
       margin-top:38px;
     }
 
+    .delivery-group{
+      display:contents;
+    }
+
     .btn{
       display:inline-flex;
       align-items:center;
       justify-content:center;
+      gap:8px;
       padding:16px 28px;
       border-radius:999px;
       font-weight:900;
@@ -250,6 +254,23 @@
       border:1px solid rgba(255,255,255,.08);
       color:#fff;
       backdrop-filter:blur(10px);
+    }
+
+    .brand-dot{
+      width:9px;
+      height:9px;
+      border-radius:999px;
+      flex-shrink:0;
+    }
+
+    .dot-glovo{
+      background:#FFC244;
+      box-shadow:0 0 8px rgba(255,194,68,.55);
+    }
+
+    .dot-uber{
+      background:#06C167;
+      box-shadow:0 0 8px rgba(6,193,103,.55);
     }
 
     .qr-box{
@@ -459,7 +480,6 @@
       box-shadow:0 18px 45px rgba(0,0,0,.45);
     }
 
-
     .promo-grid{
       display:grid;
       grid-template-columns:repeat(2,minmax(0,1fr));
@@ -540,7 +560,24 @@
       .hero h1{font-size:42px}
       .hero p{font-size:17px}
       .btn{width:100%}
-      .hero-actions{flex-direction:column}
+      .hero-actions{
+        flex-direction:column;
+        gap:12px;
+      }
+      .delivery-group{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:10px;
+        width:100%;
+      }
+      .delivery-group .btn{
+        padding:15px 10px;
+        font-size:15px;
+        white-space:nowrap;
+      }
+      .hide-sm{
+        display:none;
+      }
       .section-title{font-size:34px}
       .experience h2{font-size:34px}
       .experience-box{padding:50px 24px}
@@ -561,6 +598,14 @@
       }
       .qr-text{
         text-align:center;
+      }
+      .float-call{
+        right:14px;
+        bottom:16px;
+      }
+      .float-call a{
+        padding:10px 15px;
+        font-size:15px;
       }
     }
   </style>
@@ -605,7 +650,18 @@
 
     <div class="hero-actions">
       <a class="btn btn-gold" href="/carta.html">Ver la carta</a>
-      <a class="btn btn-dark" href="https://glovoapp.com/es/es/granada/stores/el-chiringuito-de-la-arepa-granada" target="_blank" rel="noopener">🛵 Pedir en Glovo</a>
+
+      <div class="delivery-group">
+        <a class="btn btn-dark" href="https://glovoapp.com/es/es/granada/stores/el-chiringuito-de-la-arepa-granada" target="_blank" rel="noopener">
+          <span class="brand-dot dot-glovo" aria-hidden="true"></span>
+          <span><span class="hide-sm">Pedir en </span>Glovo</span>
+        </a>
+        <a class="btn btn-dark" href="https://www.ubereats.com/store-browse-uuid/8fd6e3c8-6568-53a4-a6d4-f6bc73355928?diningMode=DELIVERY" target="_blank" rel="noopener">
+          <span class="brand-dot dot-uber" aria-hidden="true"></span>
+          <span><span class="hide-sm">Pedir en </span>Uber Eats</span>
+        </a>
+      </div>
+
       <a class="btn btn-dark" href="tel:+34858830186">📞 Llamar ahora</a>
     </div>
 
@@ -662,7 +718,6 @@
     </div>
   </div>
 </section>
-
 
 <section class="section" id="promociones">
   <div class="wrap">
@@ -740,15 +795,12 @@
   <a href="/cookies.html">Cookies</a>
   <div class="footer-credito" style="text-align: center; padding-top: 20px; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.1);">
     <a href="https://www.instagram.com/impactoenvideo/" target="_blank" rel="noopener noreferrer" style="text-decoration: none; color: #ffffff; display: flex; flex-direction: column; align-items: center;">
-        <!-- Sube tu logo al repositorio y coloca la ruta correcta aquí -->
       <img src="logo-impacto.png" alt="Logo de Impacto en Video" style="width: 45px; height: auto; margin-bottom: 8px;">
-      
-        <p style="margin: 0; font-size: 14px; font-family: sans-serif;">
-            Sitio web creado por <strong>Impacto en Video</strong>
-        </p>
+      <p style="margin: 0; font-size: 14px; font-family: sans-serif;">
+        Sitio web creado por <strong>Impacto en Video</strong>
+      </p>
     </a>
   </div>
-  
 </footer>
 
 <div class="float-call">
